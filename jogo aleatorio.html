@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime MOBA Battle V3 - Enhanced</title>
+    <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+    <!-- SELEÇÃO DE HERÓI -->
+    <div id="heroSelection">
+        <div class="selection-container">
+            <h1>🌟 ANIME MOBA BATTLE 🌟</h1>
+            
+            <!-- DIFICULDADE -->
+            <div class="difficulty-selector">
+                <h3>Dificuldade:</h3>
+                <div class="difficulty-buttons">
+                    <button class="difficulty-btn" data-difficulty="easy">
+                        <div class="diff-icon">😊</div>
+                        <div class="diff-name">Fácil</div>
+                        <div class="diff-desc">+50% HP, -25% Dano</div>
+                    </button>
+                    <button class="difficulty-btn selected" data-difficulty="normal">
+                        <div class="diff-icon">😎</div>
+                        <div class="diff-name">Normal</div>
+                        <div class="diff-desc">Balanceado</div>
+                    </button>
+                    <button class="difficulty-btn" data-difficulty="hard">
+                        <div class="diff-icon">😈</div>
+                        <div class="diff-name">Difícil</div>
+                        <div class="diff-desc">-25% HP, +50% Dano</div>
+                    </button>
+                    <button class="difficulty-btn" data-difficulty="nightmare">
+                        <div class="diff-icon">💀</div>
+                        <div class="diff-name">Pesadelo</div>
+                        <div class="diff-desc">-50% HP, +100% Dano</div>
+                    </button>
+                </div>
+            </div>
+
+            <!-- HERÓIS -->
+            <div class="heroes-grid">
+                <div class="hero-card" data-hero="sakura">
+                    <div class="hero-portrait">🌸</div>
+                    <h3>Sakura</h3>
+                    <div class="hero-role">Maga</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Cherry Blossom:</strong> Projéteis explodem causando 50% de dano em área
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="ryu">
+                    <div class="hero-portrait">🐉</div>
+                    <h3>Ryu</h3>
+                    <div class="hero-role">Guerreiro</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Dragon Fury:</strong> A cada 5 kills ganha 10% de dano permanente
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="luna">
+                    <div class="hero-portrait">🌙</div>
+                    <h3>Luna</h3>
+                    <div class="hero-role">Arqueira</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Moonlight:</strong> Críticos congelam inimigos por 1.5s
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="kaito">
+                    <div class="hero-portrait">⚡</div>
+                    <h3>Kaito</h3>
+                    <div class="hero-role">Assassino</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Lightning Strike:</strong> 15% chance de teleportar atrás do inimigo
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="yuki">
+                    <div class="hero-portrait">🥷</div>
+                    <h3>Yuki</h3>
+                    <div class="hero-role">Ninja</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Shadow Step:</strong> 20% chance de esquiva
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="hiro">
+                    <div class="hero-portrait">🛡️</div>
+                    <h3>Hiro</h3>
+                    <div class="hero-role">Paladino</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Holy Shield:</strong> Regenera escudo a cada 10s
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="mei">
+                    <div class="hero-portrait">❄️</div>
+                    <h3>Mei</h3>
+                    <div class="hero-role">Feiticeira</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Frost Aura:</strong> Inimigos próximos são desacelerados
+                    </div>
+                </div>
+
+                <div class="hero-card" data-hero="ken">
+                    <div class="hero-portrait">🗡️</div>
+                    <h3>Ken</h3>
+                    <div class="hero-role">Samurai</div>
+                    <div class="hero-stats">
+                        <div>⚔️ Dano: ⭐⭐⭐⭐</div>
+                        <div>❤️ HP: ⭐⭐⭐⭐</div>
+                        <div>⚡ Vel: ⭐⭐⭐⭐</div>
+                    </div>
+                    <div class="hero-passive">
+                        <strong>Blade Master:</strong> Ataques em combo causam dano extra
+                    </div>
+                </div>
+            </div>
+
+            <!-- HIGH SCORE -->
+            <div class="high-score-display">
+                <h3>🏆 MELHOR PONTUAÇÃO 🏆</h3>
+                <div id="highScoreInfo">
+                    <div>Herói: <span id="highScoreHero">---</span></div>
+                    <div>Onda: <span id="highScoreWave">0</span></div>
+                    <div>Kills: <span id="highScoreKills">0</span></div>
+                    <div>Dificuldade: <span id="highScoreDifficulty">---</span></div>
+                </div>
+            </div>
+
+            <button id="startGameBtn" class="start-btn" disabled>SELECIONE UM HERÓI</button>
+        </div>
+    </div>
+
+    <!-- JOGO -->
+    <div id="gameContainer" style="display: none;">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- JOYSTICK MOBILE -->
+        <div id="joystick">
+            <div class="joystick-base">
+                <div class="joystick-stick"></div>
+            </div>
+        </div>
+
+        <div id="ui">
+            <!-- STATS PANEL -->
+            <div id="stats">
+                <div><strong id="heroName">Herói</strong> - Nv <span id="level">1</span></div>
+                <div class="stat-bar">
+                    HP: <span id="hpText">100/100</span>
+                    <div class="bar"><div class="bar-fill hp-bar" id="hpBar"></div></div>
+                </div>
+                <div class="stat-bar">
+                    Mana: <span id="manaText">50/50</span>
+                    <div class="bar"><div class="bar-fill mana-bar" id="manaBar"></div></div>
+                </div>
+                <div class="stat-bar">
+                    EXP: <span id="expText">0/100</span>
+                    <div class="bar"><div class="bar-fill exp-bar" id="expBar"></div></div>
+                </div>
+                <div>Gold: <span id="gold">0</span></div>
+                <div class="passive-indicator" id="passiveIndicator">Passiva</div>
+                <div class="status-effects" id="statusEffects"></div>
+            </div>
+
+            <!-- MINI-MAP -->
+            <div id="minimap">
+                <canvas id="minimapCanvas"></canvas>
+            </div>
+
+            <!-- SCORE PANEL -->
+            <div id="scorePanel">
+                <div class="score-item">
+                    <div class="score-label">ONDA</div>
+                    <div class="score-value" id="wave">1</div>
+                </div>
+                <div class="score-item">
+                    <div class="score-label">KILLS</div>
+                    <div class="score-value" id="kills">0</div>
+                </div>
+                <div class="score-item">
+                    <div class="score-label">COMBO</div>
+                    <div class="score-value combo-display" id="combo">0</div>
+                </div>
+            </div>
+
+            <!-- TOP BUTTONS -->
+            <div id="topButtons">
+                <button class="top-btn" onclick="toggleShop()">🛒 LOJA</button>
+                <button class="top-btn" onclick="toggleSkillUpgrades()">📖 SKILLS</button>
+                <button class="top-btn" onclick="toggleTalents()">⭐ TALENTOS</button>
+                <button class="top-btn" onclick="toggleAchievements()">🏆 CONQUISTAS</button>
+            </div>
+
+            <!-- SKILLS -->
+            <div id="skills">
+                <button class="skill-btn" id="skill1" onclick="useSkill(0)">
+                    <div class="skill-level">Nv.1</div>
+                    <div class="skill-icon">1</div>
+                    <div class="skill-name">Skill 1</div>
+                    <div class="cooldown-overlay"></div>
+                    <div class="cooldown-text"></div>
+                </button>
+                <button class="skill-btn" id="skill2" onclick="useSkill(1)">
+                    <div class="skill-level">Nv.1</div>
+                    <div class="skill-icon">2</div>
+                    <div class="skill-name">Skill 2</div>
+                    <div class="cooldown-overlay"></div>
+                    <div class="cooldown-text"></div>
+                </button>
+                <button class="skill-btn" id="skill3" onclick="useSkill(2)">
+                    <div class="skill-level">Nv.1</div>
+                    <div class="skill-icon">3</div>
+                    <div class="skill-name">Skill 3</div>
+                    <div class="cooldown-overlay"></div>
+                    <div class="cooldown-text"></div>
+                </button>
+                <button class="skill-btn" id="skill4" onclick="useSkill(3)">
+                    <div class="skill-level">Nv.1</div>
+                    <div class="skill-icon">4</div>
+                    <div class="skill-name">Skill 4</div>
+                    <div class="cooldown-overlay"></div>
+                    <div class="cooldown-text"></div>
+                </button>
+            </div>
+
+            <!-- GAME OVER -->
+            <div id="gameOver">
+                <h2 id="gameOverText">GAME OVER!</h2>
+                <p id="finalScore"></p>
+                <button onclick="restartGame()">Jogar Novamente</button>
+                <button onclick="backToHeroSelection()">Voltar</button>
+            </div>
+
+            <!-- SHOP MODAL -->
+            <div id="shop">
+                <div class="modal-header">
+                    <h2>🛒 LOJA</h2>
+                    <p>Gold: <span id="shopGold">0</span></p>
+                    <button class="close-btn" onclick="toggleShop()">✕</button>
+                </div>
+                <div class="modal-content">
+                    <div class="shop-category">
+                        <h3>⚔️ Ataque</h3>
+                        <div class="shop-items" id="attackItems"></div>
+                    </div>
+                    <div class="shop-category">
+                        <h3>🛡️ Defesa</h3>
+                        <div class="shop-items" id="defenseItems"></div>
+                    </div>
+                    <div class="shop-category">
+                        <h3>⚡ Velocidade</h3>
+                        <div class="shop-items" id="speedItems"></div>
+                    </div>
+                    <div class="shop-category">
+                        <h3>✨ Especiais</h3>
+                        <div class="shop-items" id="specialItems"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SKILL UPGRADES MODAL -->
+            <div id="skillUpgrades">
+                <div class="modal-header">
+                    <h2>📖 MELHORAR SKILLS</h2>
+                    <p>Pontos: <span id="skillPointsModal">0</span> | Gold: <span id="skillUpgradeGold">0</span></p>
+                    <button class="close-btn" onclick="toggleSkillUpgrades()">✕</button>
+                </div>
+                <div class="modal-content">
+                    <div id="skillUpgradesList"></div>
+                </div>
+            </div>
+
+            <!-- TALENTS MODAL -->
+            <div id="talents">
+                <div class="modal-header">
+                    <h2>⭐ TALENTOS</h2>
+                    <p>Pontos: <span id="talentPointsModal">0</span></p>
+                    <button class="close-btn" onclick="toggleTalents()">✕</button>
+                </div>
+                <div class="modal-content">
+                    <div id="talentsList"></div>
+                </div>
+            </div>
+
+            <!-- ACHIEVEMENTS MODAL -->
+            <div id="achievements">
+                <div class="modal-header">
+                    <h2>🏆 CONQUISTAS</h2>
+                    <button class="close-btn" onclick="toggleAchievements()">✕</button>
+                </div>
+                <div class="modal-content">
+                    <div id="achievementsList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
